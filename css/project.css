@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.first-page{
+    display: grid;
+    grid-template-columns:5fr 5fr;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 2rem;
+  border-bottom:  0 4px 10px rgba(0, 0, 0, 0.5);
+    
+}
+.first-page .intro{
+    padding: 5rem 10rem;
+}
+.intro h2{
+    font-size: 6rem;
+    font-weight: 600;
+    padding-bottom: 2rem;
+}
+h3{
+    font-size: 3rem;
+    font-weight: 500 ;
+    padding-bottom: 2rem;
+}
+p{
+    font-size: 1.5rem;
+    font-weight: 500 ;
+}
+.titel{
+    font-size: 7rem;
+    font-weight: 600;
+    margin-top: 7rem;
+    
+}
+.second-page {
+    padding: 5rem 10rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 15px;
+    width: 86%;
+    text-align: center;
+    height: 93%;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px; 
+  padding: 0;
+  margin: 20px;
+  
+}
+
+.project {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0px 10px rgba(0, 0, 0, .8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.project h4 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.project ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.project ul li {
+  font-size: 2rem;
+  color: #555;
+  line-height: 1.6;
+  
+}
+.two{
+        display: flex;
+    gap: 40px;
+    margin: 40px 40px;
+   
+}
+.project-pic{
+  width: 50%;
+  height: 50rem;
+   box-shadow: 0 0px 10px rgba(0, 0, 0, .8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 5%;
+}
+.info{
+     width: 50%;
+     height: 50rem;
+     box-shadow: 0 0px 10px rgba(0, 0, 0, .8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+   border-radius: 5%;
+     
+}
+.one{
+    
+    display: flex;
+    gap: 40px;
+    margin: 40px 40px;
+}
+.one img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 5%;
+}
+.info h2{
+  text-align: center;
+  color:#C95792;
+  font-size: 7rem;
+  font-weight: 600;
+}
+.info h3{
+    margin:2rem 0 2rem 4rem;
+    font-weight: 600;
+    color:#C95792; 
+}
+.info p{
+    margin:2rem 0 2rem 4rem;
+    font-weight: 600;
+   color: #2c3e50;
+}
